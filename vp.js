@@ -277,7 +277,7 @@
         nombre: "Soporte de techo",
         corto: "Para colgar el televisor del techo.",
         h1: "Instalaci\xF3n de <em>soporte de techo</em> para TV",
-        foto: "/images/tv-instalado-soporte-pared.jpg",
+        foto: "/images/soporte-de-techo-tv-plegado.jpg",
         intro: "Instalaci\xF3n de soporte de techo para televisor en CABA y zona norte. Vemos qu\xE9 soporte va con tu pantalla y lo llevamos.",
         beneficios: [
           ["Sin ocupar la pared", "El televisor cuelga del techo.", "layers"],
@@ -286,9 +286,9 @@
         ],
         incluye: ["Soporte de techo adecuado a la TV", "Anclaje", "Colgado del televisor"],
         fotos: [
-          "/images/tv-grande-living.jpg",
-          "/images/tv-instalado-soporte-pared.jpg",
-          "/images/tv-en-pared-nivel-laser.jpg"
+          "/images/soporte-de-techo-tv-plegado.jpg",
+          "/images/soporte-de-techo-tv-living.jpg",
+          "/images/soporte-de-techo-hormigon.jpg"
         ],
         faq: [
           ["\xBFLlevan el soporte?", "S\xED, vamos con el soporte que corresponde a tu televisor."],
@@ -436,7 +436,10 @@
       "/images/soporte-articulado-tv-pared.jpg",
       "/images/soporte-fijo-tv-nivelado.jpg",
       "/images/tv-sobre-panel-de-madera.jpg",
-      "/images/soporte-movil-doble-brazo.jpg"
+      "/images/soporte-movil-doble-brazo.jpg",
+      "/images/soporte-de-techo-tv-plegado.jpg",
+      "/images/soporte-de-techo-tv-living.jpg",
+      "/images/soporte-de-techo-hormigon.jpg"
     ],
     fotosAlt: {
       "/images/soporte-movil-tv-nivel-laser.jpg": "Soporte m\xF3vil amurado con l\xEDnea de nivel l\xE1ser",
@@ -448,7 +451,10 @@
       "/images/soporte-articulado-tv-pared.jpg": "Soporte articulado amurado antes de colgar el televisor",
       "/images/soporte-fijo-tv-nivelado.jpg": "Soporte fijo nivelado con l\xE1ser sobre un panel",
       "/images/tv-sobre-panel-de-madera.jpg": "Televisor instalado sobre un panel de madera",
-      "/images/soporte-movil-doble-brazo.jpg": "Soporte m\xF3vil de doble brazo amurado"
+      "/images/soporte-movil-doble-brazo.jpg": "Soporte m\xF3vil de doble brazo amurado",
+      "/images/soporte-de-techo-tv-plegado.jpg": "Televisor colgado del techo con soporte plegable",
+      "/images/soporte-de-techo-tv-living.jpg": "Televisor instalado con soporte de techo en un living",
+      "/images/soporte-de-techo-hormigon.jpg": "Soporte de techo amurado a un techo de hormig\xF3n"
     },
     resenas: [],
     faqInicio: [
