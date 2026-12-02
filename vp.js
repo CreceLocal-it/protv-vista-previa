@@ -173,7 +173,6 @@
           "/images/tv-sobre-panel-de-madera.jpg",
           "/images/tv-en-pared-nivel-laser.jpg",
           "/images/tv-instalado-soporte-pared.jpg",
-          "/images/tv-grande-instalado-panel.jpg",
           "/images/tv-marco-madera-en-pared.jpg"
         ],
         faq: [
@@ -278,7 +277,7 @@
         nombre: "Soporte de techo",
         corto: "Para colgar el televisor del techo.",
         h1: "Instalaci\xF3n de <em>soporte de techo</em> para TV",
-        foto: "/images/tv-grande-instalado-panel.jpg",
+        foto: "/images/tv-instalado-soporte-pared.jpg",
         intro: "Instalaci\xF3n de soporte de techo para televisor en CABA y zona norte. Vemos qu\xE9 soporte va con tu pantalla y lo llevamos.",
         beneficios: [
           ["Sin ocupar la pared", "El televisor cuelga del techo.", "layers"],
@@ -288,7 +287,7 @@
         incluye: ["Soporte de techo adecuado a la TV", "Anclaje", "Colgado del televisor"],
         fotos: [
           "/images/tv-grande-living.jpg",
-          "/images/tv-grande-instalado-panel.jpg",
+          "/images/tv-instalado-soporte-pared.jpg",
           "/images/tv-en-pared-nivel-laser.jpg"
         ],
         faq: [
@@ -323,7 +322,7 @@
         fotos: [
           "/images/tv-marco-madera-en-pared.jpg",
           "/images/tv-sobre-panel-de-madera.jpg",
-          "/images/tv-grande-instalado-panel.jpg"
+          "/images/tv-instalado-soporte-pared.jpg"
         ],
         faq: [
           [
@@ -392,7 +391,7 @@
         slug: "olivos",
         nombre: "Olivos",
         confirmada: true,
-        foto: "/images/tv-grande-instalado-panel.jpg",
+        foto: "/images/tv-en-pared-nivel-laser.jpg",
         linea: "Instalaci\xF3n de soportes de TV",
         localidades: ["Olivos", "La Lucila"],
         cercanas: ["san-isidro"]
@@ -435,7 +434,6 @@
       "/images/tv-marco-madera-en-pared.jpg",
       "/images/soporte-movil-brazo-extendido.jpg",
       "/images/soporte-articulado-tv-pared.jpg",
-      "/images/tv-grande-instalado-panel.jpg",
       "/images/soporte-fijo-tv-nivelado.jpg",
       "/images/tv-sobre-panel-de-madera.jpg",
       "/images/soporte-movil-doble-brazo.jpg"
@@ -448,7 +446,6 @@
       "/images/tv-marco-madera-en-pared.jpg": "Televisor con marco de madera en la pared",
       "/images/soporte-movil-brazo-extendido.jpg": "Soporte m\xF3vil con el brazo extendido",
       "/images/soporte-articulado-tv-pared.jpg": "Soporte articulado amurado antes de colgar el televisor",
-      "/images/tv-grande-instalado-panel.jpg": "Televisor grande instalado en un living",
       "/images/soporte-fijo-tv-nivelado.jpg": "Soporte fijo nivelado con l\xE1ser sobre un panel",
       "/images/tv-sobre-panel-de-madera.jpg": "Televisor instalado sobre un panel de madera",
       "/images/soporte-movil-doble-brazo.jpg": "Soporte m\xF3vil de doble brazo amurado"
@@ -975,7 +972,7 @@
   // _vp.ts
   var el = document.querySelector("[data-vp]");
   initSite((to) => {
-    location.href = to.indexOf("/protv-vista-previa")===0 ? to : "/protv-vista-previa" + to;
+    location.href = to.indexOf("/protv-vista-previa") === 0 ? to : "/protv-vista-previa" + to;
   });
   bindPage(el.dataset.vp);
 })();
