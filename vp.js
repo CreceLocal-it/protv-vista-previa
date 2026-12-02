@@ -52,7 +52,43 @@
         provincia: "Buenos Aires",
         texto: "CABA y zona norte"
       },
-      horarios: [],
+      horarios: [
+        {
+          dia: "Lunes",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "Martes",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "Mi\xE9rcoles",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "Jueves",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "Viernes",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "S\xE1bado",
+          abre: "08:00",
+          cierra: "23:00"
+        },
+        {
+          dia: "Domingo",
+          abre: "11:00",
+          cierra: "23:00"
+        }
+      ],
       redes: {
         instagram: "https://www.instagram.com/instalador_soporte_tv/"
       },
@@ -62,7 +98,7 @@
       dominio: "https://protv-instalaciones.com",
       logo: "/images/logo.png",
       logoAncho: 420,
-      logoAlto: 130,
+      logoAlto: 143,
       actualizado: "2026-12-02"
     },
     textos: {
